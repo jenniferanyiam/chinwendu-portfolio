@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Ohanson Chiwendu Favour — customer support, e-commerce assistance and social media promotion.">
+  <meta name="theme-color" content="#172b4d">
+  <title>Ohanson Chiwendu Favour | Professional Portfolio</title>
+  <style>
+    :root {
+      --navy: #172b4d;
+      --navy-2: #233e63;
+      --gold: #b78a45;
+      --cream: #f8f6f1;
+      --ink: #253247;
+      --muted: #667085;
+      --line: #e8e5de;
+      --white: #fff;
+      --shadow: 0 18px 55px rgba(23,43,77,.10);
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: #fff;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .nav {
+      display:flex; justify-content:space-between; align-items:center;
+      padding: 20px 0; gap: 20px;
+    }
+    .brand { font-weight: 800; letter-spacing: .04em; color:var(--navy); }
+    .brand span { color:var(--gold); }
+    .navlinks { display:flex; gap:24px; flex-wrap:wrap; }
+    .navlinks a { text-decoration:none; font-size:.92rem; color:#536176; font-weight:600; }
+    .navlinks a:hover { color:var(--gold); }
+    .hero {
+      background: linear-gradient(120deg, #f8f6f1 0%, #f2f4f7 100%);
+      border-radius: 30px; overflow:hidden; display:grid;
+      grid-template-columns: 1.1fr .9fr; align-items:center; gap:42px;
+      padding: clamp(28px, 5vw, 64px); margin: 12px auto 70px;
+    }
+    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:.16em; font-size:.75rem; font-weight:800; }
+    h1 { color:var(--navy); font-size:clamp(2.35rem, 5vw, 4.5rem); line-height:1.06; letter-spacing:-.045em; margin:14px 0 18px; }
+    .role { color:var(--navy-2); font-weight:750; font-size:1rem; line-height:1.5; }
+    .lead { max-width:590px; color:#586579; font-size:1.06rem; margin:18px 0 28px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:12px 19px; border-radius:999px; text-decoration:none; font-weight:750; font-size:.92rem; }
+    .btn.primary { background:var(--navy); color:white; }
+    .btn.secondary { border:1px solid #cfd5de; color:var(--navy); background:rgba(255,255,255,.65); }
+    .portrait-frame { position:relative; max-width:390px; justify-self:center; width:100%; }
+    .portrait-frame:before { content:""; position:absolute; inset:18px -14px -14px 18px; border:2px solid rgba(183,138,69,.55); border-radius:24px; }
+    .portrait { position:relative; display:block; width:100%; aspect-ratio:4/5; object-fit:cover; object-position:center 28%; border-radius:24px; box-shadow:var(--shadow); }
+    section { padding: 0 0 70px; }
+    .section-head { margin-bottom:28px; }
+    .section-head .eyebrow { display:block; margin-bottom:7px; }
+    h2 { margin:0; color:var(--navy); font-size:clamp(1.8rem, 3vw, 2.55rem); line-height:1.15; letter-spacing:-.03em; }
+    .section-intro { color:var(--muted); max-width:700px; margin:12px 0 0; }
+    .about-grid { display:grid; grid-template-columns:1.2fr .8fr; gap:24px; }
+    .panel { border:1px solid var(--line); border-radius:var(--radius); padding:26px; background:#fff; }
+    .panel.soft { background:var(--cream); border-color:transparent; }
+    .panel h3 { margin:0 0 10px; color:var(--navy); font-size:1.1rem; }
+    .panel p { margin:0; color:#586579; }
+    .facts { display:grid; gap:14px; }
+    .fact { padding-bottom:12px; border-bottom:1px solid var(--line); }
+    .fact:last-child { border:0; padding:0; }
+    .fact small { display:block; color:var(--muted); text-transform:uppercase; letter-spacing:.1em; font-size:.68rem; font-weight:800; }
+    .fact strong { color:var(--navy); }
+    .skills { display:grid; grid-template-columns:repeat(4,1fr); gap:13px; }
+    .skill { background:var(--cream); border:1px solid #efede7; border-radius:16px; padding:17px 16px; color:var(--navy); font-weight:700; font-size:.92rem; }
+    .experience { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .experience-card { border:1px solid var(--line); border-radius:var(--radius); padding:24px; background:#fff; box-shadow:0 8px 30px rgba(23,43,77,.04); }
+    .experience-card .number { color:var(--gold); font-size:.78rem; font-weight:850; letter-spacing:.12em; }
+    .experience-card h3 { color:var(--navy); margin:8px 0 3px; font-size:1.17rem; }
+    .experience-card .subtitle { color:var(--muted); font-size:.86rem; font-weight:700; margin-bottom:14px; }
+    ul { padding-left:19px; margin:0; color:#586579; }
+    li { margin:7px 0; }
+    .services { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+    .service { padding:19px 20px; border-radius:16px; background:#f7f8fa; display:flex; gap:14px; align-items:flex-start; }
+    .service .dot { width:10px; height:10px; border-radius:50%; background:var(--gold); margin-top:8px; flex:none; }
+    .service strong { color:var(--navy); display:block; }
+    .service span { color:var(--muted); font-size:.9rem; }
+    .contact {
+      background:var(--navy); color:#fff; border-radius:28px; padding:clamp(28px,5vw,52px);
+      display:flex; align-items:center; justify-content:space-between; gap:28px;
+    }
+    .contact h2 { color:#fff; }
+    .contact p { color:#d6deea; max-width:600px; margin-bottom:0; }
+    .contact .btn { background:#fff; color:var(--navy); white-space:nowrap; }
+    footer { padding:28px 0; color:var(--muted); font-size:.85rem; text-align:center; }
+    @media (max-width: 800px) {
+      .hero { grid-template-columns:1fr; gap:32px; }
+      .portrait-frame { max-width:310px; }
+      .about-grid { grid-template-columns:1fr; }
+      .skills { grid-template-columns:repeat(2,1fr); }
+      .experience { grid-template-columns:1fr; }
+      .contact { display:block; }
+      .contact .btn { margin-top:22px; }
+    }
+    @media (max-width: 520px) {
+      .wrap { width:min(100% - 28px, 1120px); }
+      .nav { align-items:flex-start; flex-direction:column; }
+      .navlinks { gap:14px; }
+      .hero { border-radius:22px; margin-bottom:54px; }
+      .services { grid-template-columns:1fr; }
+      .skills { gap:9px; }
+      .skill { font-size:.84rem; padding:13px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <div class="brand">CHIWENDU<span>.</span></div>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="intro-title">
+      <div>
+        <div class="eyebrow">Professional Portfolio</div>
+        <h1 id="intro-title">Ohanson Chiwendu Favour</h1>
+        <div class="role">Customer Support · E-commerce Assistant · Social Media Promotion</div>
+        <p class="lead">
+          I support businesses with thoughtful customer communication, online order assistance,
+          Facebook product promotion and everyday computer-based tasks. I value clear communication,
+          reliability and a helpful customer experience.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#experience">Explore my experience</a>
+          <a class="btn secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="portrait-frame">
+        <img class="portrait" src="assets/chiwendu-portrait.jpg" alt="Portrait of Ohanson Chiwendu Favour">
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="section-head">
+        <span class="eyebrow">A little about me</span>
+        <h2>Organized support. Helpful service.</h2>
+        <p class="section-intro">A practical background in customer-facing work, online promotion and e-commerce support.</p>
+      </div>
+      <div class="about-grid">
+        <div class="panel">
+          <h3>Professional Profile</h3>
+          <p>
+            I have experience assisting customers in a retail environment, promoting products on Facebook,
+            responding to customer emails, handling online orders and coordinating dispatch. I am comfortable
+            using a computer and supporting routine digital and administrative tasks. I enjoy helping customers
+            receive clear information and a smooth service experience.
+          </p>
+        </div>
+        <div class="panel soft facts">
+          <div class="fact"><small>Based in</small><strong>Owerri, Imo State, Nigeria</strong></div>
+          <div class="fact"><small>Focus</small><strong>Customer support & e-commerce</strong></div>
+          <div class="fact"><small>Work style</small><strong>Helpful · Reliable · Organized</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-head">
+        <span class="eyebrow">What I bring</span>
+        <h2>Core skills</h2>
+        <p class="section-intro">Skills reflected in my previous work and the tasks I have supported.</p>
+      </div>
+      <div class="skills">
+        <div class="skill">Customer service</div>
+        <div class="skill">Email communication</div>
+        <div class="skill">Facebook promotion</div>
+        <div class="skill">Online order handling</div>
+        <div class="skill">Dispatch coordination</div>
+        <div class="skill">Computer literacy</div>
+        <div class="skill">E-commerce support</div>
+        <div class="skill">Customer enquiries</div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="section-head">
+        <span class="eyebrow">Where I have contributed</span>
+        <h2>Work experience</h2>
+        <p class="section-intro">A summary of the responsibilities shared from my previous roles.</p>
+      </div>
+      <div class="experience">
+        <article class="experience-card">
+          <div class="number">01 / CUSTOMER SERVICE</div>
+          <h3>Zubby Supermarket</h3>
+          <div class="subtitle">Customer-facing support</div>
+          <ul>
+            <li>Assisted customers with questions and shopping-related needs.</li>
+            <li>Communicated with customers and helped them find the support they needed.</li>
+          </ul>
+        </article>
+        <article class="experience-card">
+          <div class="number">02 / PRODUCT PROMOTION</div>
+          <h3>Coca-Cola</h3>
+          <div class="subtitle">Facebook advertising support</div>
+          <ul>
+            <li>Supported product advertising and promotion on Facebook.</li>
+            <li>Helped present products to online audiences.</li>
+          </ul>
+        </article>
+        <article class="experience-card">
+          <div class="number">03 / E-COMMERCE</div>
+          <h3>Ladies Exclusive Couture</h3>
+          <div class="subtitle">Online sales & customer support</div>
+          <ul>
+            <li>Promoted fashion products on Facebook.</li>
+            <li>Responded to customer emails and enquiries.</li>
+            <li>Handled online orders and coordinated dispatch for delivery.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-head">
+        <span class="eyebrow">How I can help</span>
+        <h2>Support I can provide</h2>
+      </div>
+      <div class="services">
+        <div class="service"><span class="dot"></span><div><strong>Customer support</strong><span>Responding to enquiries with clear, courteous communication.</span></div></div>
+        <div class="service"><span class="dot"></span><div><strong>Email assistance</strong><span>Helping manage customer emails and routine follow-ups.</span></div></div>
+        <div class="service"><span class="dot"></span><div><strong>Online order support</strong><span>Assisting with order details and customer updates.</span></div></div>
+        <div class="service"><span class="dot"></span><div><strong>Facebook product promotion</strong><span>Supporting product visibility through Facebook posts and advertising tasks.</span></div></div>
+        <div class="service"><span class="dot"></span><div><strong>Dispatch coordination</strong><span>Following up on delivery arrangements and dispatch communication.</span></div></div>
+        <div class="service"><span class="dot"></span><div><strong>Basic admin support</strong><span>Completing routine computer-based and organizational tasks.</span></div></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact">
+        <div>
+          <span class="eyebrow">Let's work together</span>
+          <h2>Need friendly, organized support?</h2>
+          <p>I would be happy to discuss how I can support your customers and day-to-day online tasks. You can contact me through my Upwork or LinkedIn profile.</p>
+        </div>
+        <a class="btn" href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer">Find me on Upwork</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    © <span id="year"></span> Ohanson Chiwendu Favour · Owerri, Nigeria
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
